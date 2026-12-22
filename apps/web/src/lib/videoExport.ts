@@ -23,8 +23,8 @@ async function renderPng(svg: string, canvas: HTMLCanvasElement): Promise<Uint8A
 }
 
 /** Records the CSS animations of an SVG card into a transparent QuickTime video. */
-export async function exportCardVideo(cardUrl: string): Promise<Blob> {
-	const response = await fetch(cardUrl)
+export async function exportCardVideo(cardUrl: string, signal: AbortSignal): Promise<Blob> {
+	const response = await fetch(cardUrl, { signal })
 	if (!response.ok || response.headers.has('X-Error-Status')) throw new Error('Card unavailable')
 
 	const doc = new DOMParser().parseFromString(await response.text(), 'image/svg+xml')
@@ -55,6 +55,7 @@ export async function exportCardVideo(cardUrl: string): Promise<Blob> {
 			element.style.animationDelay = `${delay - i / FPS}s`
 			element.style.animationPlayState = 'paused'
 		}
+		signal.throwIfAborted()
 		frames.push(await renderPng(serializer.serializeToString(doc), canvas))
 	}
 

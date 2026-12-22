@@ -11,7 +11,7 @@
 
 <script setup lang="ts">
 import { Film, LoaderCircle } from '@lucide/vue'
-import { ref } from 'vue'
+import { onBeforeUnmount, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 import { defineMessages } from '../../helpers/i18n'
@@ -33,19 +33,23 @@ const m = defineMessages({
 
 const exporting = ref(false)
 const failed = ref(false)
+const unmounted = new AbortController()
+onBeforeUnmount(() => unmounted.abort())
 
 async function download() {
 	exporting.value = true
 	failed.value = false
 	const filename = `${props.filename}.mov`
 	try {
-		const video = await exportCardVideo(props.url)
+		const video = await exportCardVideo(props.url, unmounted.signal)
+		if (unmounted.signal.aborted) return
 		const link = document.createElement('a')
 		link.href = URL.createObjectURL(video)
 		link.download = filename
 		link.click()
 		setTimeout(() => URL.revokeObjectURL(link.href))
 	} catch (error) {
+		if (unmounted.signal.aborted) return
 		console.error(error)
 		failed.value = true
 	} finally {
