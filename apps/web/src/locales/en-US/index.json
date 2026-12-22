@@ -2,6 +2,12 @@
   "action.copy": {
     "message": "Copy {label}"
   },
+  "action.downloadVideo": {
+    "message": "Download animation as video"
+  },
+  "action.exportingVideo": {
+    "message": "Creating video…"
+  },
   "action.reset": {
     "message": "Reset"
   },
@@ -22,6 +28,9 @@
   },
   "error.apiDown": {
     "message": "The {platform} API is currently down."
+  },
+  "error.videoExport": {
+    "message": "The video could not be created."
   },
   "field.badgeMetric": {
     "message": "Badge Metric"
