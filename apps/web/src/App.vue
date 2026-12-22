@@ -34,6 +34,11 @@
 							:target-url="targetUrl"
 							:platform-name="builder.platformConfig.value.name"
 						/>
+						<VideoDownload
+							v-if="videoAvailable"
+							:url="builder.embedUrl.value!"
+							:filename="builder.identifier.value.trim()"
+						/>
 					</CardSection>
 					<CardSection :title="t(m.embedCode.id)">
 						<div class="flex flex-col gap-2">
@@ -77,6 +82,7 @@ import AppHeader from './components/layout/AppHeader.vue'
 import CardSection from './components/layout/CardSection.vue'
 import OutputBlock from './components/preview/OutputBlock.vue'
 import PreviewPanel from './components/preview/PreviewPanel.vue'
+import VideoDownload from './components/preview/VideoDownload.vue'
 import Button from './components/ui/Button.vue'
 import { EmbedBuilderKey, useEmbedBuilder } from './composables/useEmbedBuilder'
 import { useEmbedPreview } from './composables/useEmbedPreview'
@@ -110,6 +116,10 @@ const m = defineMessages({
 })
 
 const targetUrl = computed(() => preview.metaUrl.value || builder.targetUrlFallback.value)
+
+const videoAvailable = computed(
+	() => !!builder.embedUrl.value && builder.embedType.value === 'card' && builder.animations.value,
+)
 
 const markdownText = computed(() => {
 	if (!builder.embedUrl.value) return ''
