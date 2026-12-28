@@ -1,0 +1,338 @@
+{
+  "action.copy": {
+    "message": "{label} kopieren"
+  },
+  "action.reset": {
+    "message": "Zurücksetzen"
+  },
+  "app.subtitle": {
+    "message": "Generiere schnelle, schöne und konsistente einbettbare Karten und Abzeichen für Inhalte von Modrinth, CurseForge, Hangar und Spigot."
+  },
+  "colorScheme.auto": {
+    "message": "System"
+  },
+  "colorScheme.dark": {
+    "message": "Dunkel"
+  },
+  "colorScheme.label": {
+    "message": "Farbschema"
+  },
+  "colorScheme.light": {
+    "message": "Hell"
+  },
+  "error.apiDown": {
+    "message": "Die API von {platform} ist derzeit nicht verfügbar."
+  },
+  "field.badgeMetric": {
+    "message": "Abzeichen-Metrik"
+  },
+  "field.platform": {
+    "message": "Plattform"
+  },
+  "field.projectType": {
+    "message": "Projekttyp"
+  },
+  "field.target": {
+    "message": "Ziel"
+  },
+  "field.type": {
+    "message": "Typ"
+  },
+  "field.url": {
+    "message": "URL"
+  },
+  "footer.credits": {
+    "message": "Mit ♥ gemacht von"
+  },
+  "footer.crowdin.description": {
+    "message": "Übersetze Modfolio auf Crowdin"
+  },
+  "footer.crowdin.title": {
+    "message": "Mithelfen bei der Übersetzung"
+  },
+  "footer.github.description": {
+    "message": "Quellcode durchsuchen"
+  },
+  "footer.github.title": {
+    "message": "Auf GitHub einen Stern geben"
+  },
+  "footer.kofi.description": {
+    "message": "Unterstütze mich auf Ko-fi"
+  },
+  "footer.kofi.title": {
+    "message": "Unterstütze mich"
+  },
+  "hint.accentColor": {
+    "message": "Für Highlights und Diagramme verwendet"
+  },
+  "hint.animations": {
+    "message": "Das eingebettete Element beim Laden animieren"
+  },
+  "hint.badgeMetric": {
+    "message": "Die Statistik, die auf dem Badge angezeigt wird"
+  },
+  "hint.downloadBars": {
+    "message": "Vergleiche Projekt-Downloads mit Diagrammen"
+  },
+  "hint.projectType": {
+    "message": "Nur Projekte dieses Typs anzeigen"
+  },
+  "hint.relativeTime": {
+    "message": "Daten relativ zu heute anzeigen"
+  },
+  "hint.showBorder": {
+    "message": "Rahmen um das Element anzeigen"
+  },
+  "hint.showFiles": {
+    "message": "Die aktuellsten Dateien auflisten"
+  },
+  "hint.showIcon": {
+    "message": "Das Plattformlogo auf dem Abzeichen anzeigen"
+  },
+  "hint.showProjects": {
+    "message": "Projekte auflisten"
+  },
+  "hint.showSummary": {
+    "message": "Beschreibungstext anzeigen"
+  },
+  "hint.showVersions": {
+    "message": "Liste die letzten Versionen auf"
+  },
+  "hint.sparklines": {
+    "message": "Darstellung der Veröffentlichungen im Laufe der Zeit"
+  },
+  "hint.target": {
+    "message": "Worum es im Embed geht"
+  },
+  "hint.transparentBg": {
+    "message": "Transparent sieht in den meisten Situationen am besten aus, da es sich dem Hintergrund anpasst ohne den Stil zu verändern."
+  },
+  "hint.type": {
+    "message": "Eine detaillierte Karte oder ein kompaktes Abzeichen"
+  },
+  "hint.url": {
+    "message": "Füge einen Link ein, um alle Felder unten automatisch auszufüllen"
+  },
+  "metric.downloads": {
+    "message": "Downloads"
+  },
+  "metric.followers": {
+    "message": "Followers"
+  },
+  "metric.likes": {
+    "message": "Likes"
+  },
+  "metric.players": {
+    "message": "Spieler Online"
+  },
+  "metric.projects": {
+    "message": "Projekte"
+  },
+  "metric.rank": {
+    "message": "Rang"
+  },
+  "metric.rating": {
+    "message": "Bewertung"
+  },
+  "metric.resources": {
+    "message": "Ressourcen"
+  },
+  "metric.stars": {
+    "message": "Sterne"
+  },
+  "metric.versions": {
+    "message": "Versionen"
+  },
+  "metric.views": {
+    "message": "Aufrufe"
+  },
+  "option.accentColor": {
+    "message": "Akzentfarbe"
+  },
+  "option.animations": {
+    "message": "Animationen"
+  },
+  "option.bgColor": {
+    "message": "Hintergrundfarbe"
+  },
+  "option.customColor": {
+    "message": "Eigene Farbe"
+  },
+  "option.downloadBars": {
+    "message": "Leisten zum Anzeigen der Downloads"
+  },
+  "option.maxFiles": {
+    "message": "Maximale Anzahl von Dateien"
+  },
+  "option.maxProjects": {
+    "message": "Maximale Anzahl von Projekten"
+  },
+  "option.maxVersions": {
+    "message": "Maximale Anzahl von Versionen"
+  },
+  "option.relativeTime": {
+    "message": "Relative Zeit"
+  },
+  "option.showBorder": {
+    "message": "Rahmen anzeigen"
+  },
+  "option.showFiles": {
+    "message": "Dateien anzeigen"
+  },
+  "option.showIcon": {
+    "message": "Plattform-Icon anzeigen"
+  },
+  "option.showProjects": {
+    "message": "Projekte anzeigen"
+  },
+  "option.showSummary": {
+    "message": "Zusammenfassung anzeigen"
+  },
+  "option.showVersions": {
+    "message": "Versionen anzeigen"
+  },
+  "option.sparklines": {
+    "message": "Sparkline-Graphen"
+  },
+  "output.htmlPlaceholder": {
+    "message": "Dein HTML-Code wird hier angezeigt"
+  },
+  "output.markdownPlaceholder": {
+    "message": "Dein Markdown-Code wird hier angezeigt"
+  },
+  "output.urlPlaceholder": {
+    "message": "Deine URL wird hier angezeigt"
+  },
+  "preview.imageAlt": {
+    "message": "Vorschau"
+  },
+  "preview.placeholder": {
+    "message": "Deine Embed wird hier angezeigt"
+  },
+  "projectType.all": {
+    "message": "Alle Typen"
+  },
+  "projectType.bukkitPlugin": {
+    "message": "Bukkit Plugins"
+  },
+  "projectType.datapack": {
+    "message": "Data Packs"
+  },
+  "projectType.mod": {
+    "message": "Mods"
+  },
+  "projectType.modpack": {
+    "message": "Modpacks"
+  },
+  "projectType.plugin": {
+    "message": "Plugins"
+  },
+  "projectType.resourcepack": {
+    "message": "Ressourcenpakete"
+  },
+  "projectType.shader": {
+    "message": "Shader"
+  },
+  "projectType.texturePack": {
+    "message": "Texture Packs"
+  },
+  "section.configuration": {
+    "message": "Konfiguration"
+  },
+  "section.customization": {
+    "message": "Anpassung"
+  },
+  "section.embedCode": {
+    "message": "Eingebetteter Code"
+  },
+  "section.html": {
+    "message": "HTML"
+  },
+  "section.markdown": {
+    "message": "Markdown"
+  },
+  "section.preview": {
+    "message": "Vorschau"
+  },
+  "section.url": {
+    "message": "URL"
+  },
+  "target.author": {
+    "message": "Autor"
+  },
+  "target.collection": {
+    "message": "Kollektion"
+  },
+  "target.organization": {
+    "message": "Organisation"
+  },
+  "target.project": {
+    "message": "Projekt"
+  },
+  "target.resource": {
+    "message": "Ressource"
+  },
+  "target.user": {
+    "message": "Benutzer"
+  },
+  "type.badge": {
+    "message": "Abzeichen"
+  },
+  "type.card": {
+    "message": "Karte"
+  },
+  "value.label.author": {
+    "message": "Autor ID"
+  },
+  "value.label.collection": {
+    "message": "Kollektions-ID"
+  },
+  "value.label.default": {
+    "message": "Wert"
+  },
+  "value.label.organization": {
+    "message": "Organisations-Abkürzung"
+  },
+  "value.label.project.default": {
+    "message": "Projekt-Abkürzung"
+  },
+  "value.label.project.numeric": {
+    "message": "Projekt-ID"
+  },
+  "value.label.resource": {
+    "message": "Ressourcen-ID"
+  },
+  "value.label.user.curseforge": {
+    "message": "Nutzer-ID"
+  },
+  "value.label.user.default": {
+    "message": "Nutzername"
+  },
+  "value.placeholder.author": {
+    "message": "Author-ID eingeben"
+  },
+  "value.placeholder.collection": {
+    "message": "Kollektions-ID eingeben"
+  },
+  "value.placeholder.organization": {
+    "message": "Organisations-Slug oder -ID eingeben"
+  },
+  "value.placeholder.project.default": {
+    "message": "Projekt-ID oder Slug eingeben"
+  },
+  "value.placeholder.project.numeric": {
+    "message": "Projekt-ID eingeben"
+  },
+  "value.placeholder.resource": {
+    "message": "Ressourcen-ID eingeben"
+  },
+  "value.placeholder.user.curseforge": {
+    "message": "Nutzer-ID eingeben"
+  },
+  "value.placeholder.user.default": {
+    "message": "Nutzername oder Nutzer-ID eingeben"
+  },
+  "warning.apiSlow": {
+    "message": "Die API von {platform} reagiert langsam. Einbettungen können länger laden."
+  }
+}

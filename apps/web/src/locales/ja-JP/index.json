@@ -1,0 +1,338 @@
+{
+  "action.copy": {
+    "message": "{label} をコピー"
+  },
+  "action.reset": {
+    "message": "リセット"
+  },
+  "app.subtitle": {
+    "message": "Modrinth、CurseForge、Hangar、Spigotのコンテンツ向けに、高速で美しく、統一感のある埋め込み可能なカードやバッジを生成します。"
+  },
+  "colorScheme.auto": {
+    "message": "システム"
+  },
+  "colorScheme.dark": {
+    "message": "ダーク"
+  },
+  "colorScheme.label": {
+    "message": "配色"
+  },
+  "colorScheme.light": {
+    "message": "ライト"
+  },
+  "error.apiDown": {
+    "message": "{platform} API は現在ダウンしています。"
+  },
+  "field.badgeMetric": {
+    "message": "バッジの指標"
+  },
+  "field.platform": {
+    "message": "プラットフォーム"
+  },
+  "field.projectType": {
+    "message": "プロジェクトの種類"
+  },
+  "field.target": {
+    "message": "対象"
+  },
+  "field.type": {
+    "message": "タイプ"
+  },
+  "field.url": {
+    "message": "URL"
+  },
+  "footer.credits": {
+    "message": "制作:♥ by"
+  },
+  "footer.crowdin.description": {
+    "message": "CrowdinでModfolioを翻訳"
+  },
+  "footer.crowdin.title": {
+    "message": "翻訳に協力"
+  },
+  "footer.github.description": {
+    "message": "ソースコードを閲覧"
+  },
+  "footer.github.title": {
+    "message": "GitHubでスターを付ける"
+  },
+  "footer.kofi.description": {
+    "message": "Ko-Fiで支援する"
+  },
+  "footer.kofi.title": {
+    "message": "支援する"
+  },
+  "hint.accentColor": {
+    "message": "ハイライトやグラフに使用されます"
+  },
+  "hint.animations": {
+    "message": "ロード中に埋め込みをアニメーションさせる"
+  },
+  "hint.badgeMetric": {
+    "message": "バッジに表示される統計情報"
+  },
+  "hint.downloadBars": {
+    "message": "プロジェクトのダウンロードをバーで比較する"
+  },
+  "hint.projectType": {
+    "message": "このタイプのプロジェクトのみを含める"
+  },
+  "hint.relativeTime": {
+    "message": "今日からの日付を表示"
+  },
+  "hint.showBorder": {
+    "message": "埋め込みの周りに枠線を引く"
+  },
+  "hint.showFiles": {
+    "message": "最新ファイルを一覧表示する"
+  },
+  "hint.showIcon": {
+    "message": "プラットフォームのロゴをバッジに表示する"
+  },
+  "hint.showProjects": {
+    "message": "カードにプロジェクトをリストアップする"
+  },
+  "hint.showSummary": {
+    "message": "説明文を表示"
+  },
+  "hint.showVersions": {
+    "message": "最新バージョンを一覧表示する"
+  },
+  "hint.sparklines": {
+    "message": "時間の経過に伴うリリース状況のグラフ"
+  },
+  "hint.target": {
+    "message": "埋め込みの内容について"
+  },
+  "hint.transparentBg": {
+    "message": "「透明」は、背景のスタイルを変えることなく溶け込むため、ほとんどの状況で最も適しています。"
+  },
+  "hint.type": {
+    "message": "詳細なカードまたはコンパクトなバッジ"
+  },
+  "hint.url": {
+    "message": "下記のすべてを埋めるためにリンクを貼り付けてください"
+  },
+  "metric.downloads": {
+    "message": "ダウンロード"
+  },
+  "metric.followers": {
+    "message": "フォロワー"
+  },
+  "metric.likes": {
+    "message": "いいね"
+  },
+  "metric.players": {
+    "message": "オンラインプレイヤー"
+  },
+  "metric.projects": {
+    "message": "プロジェクト"
+  },
+  "metric.rank": {
+    "message": "ランク"
+  },
+  "metric.rating": {
+    "message": "評価"
+  },
+  "metric.resources": {
+    "message": "リソース"
+  },
+  "metric.stars": {
+    "message": "スター"
+  },
+  "metric.versions": {
+    "message": "バージョン"
+  },
+  "metric.views": {
+    "message": "閲覧数"
+  },
+  "option.accentColor": {
+    "message": "アクセントカラー"
+  },
+  "option.animations": {
+    "message": "アニメーション"
+  },
+  "option.bgColor": {
+    "message": "背景カラー"
+  },
+  "option.customColor": {
+    "message": "カスタムカラー"
+  },
+  "option.downloadBars": {
+    "message": "ダウンロードバー"
+  },
+  "option.maxFiles": {
+    "message": "最大ファイル"
+  },
+  "option.maxProjects": {
+    "message": "最大プロジェクト"
+  },
+  "option.maxVersions": {
+    "message": "最大バージョン"
+  },
+  "option.relativeTime": {
+    "message": "相対時間"
+  },
+  "option.showBorder": {
+    "message": "枠線を表示"
+  },
+  "option.showFiles": {
+    "message": "ファイルを表示"
+  },
+  "option.showIcon": {
+    "message": "プラットフォームアイコンを表示"
+  },
+  "option.showProjects": {
+    "message": "プロジェクトを表示"
+  },
+  "option.showSummary": {
+    "message": "概要を表示"
+  },
+  "option.showVersions": {
+    "message": "バージョンを表示"
+  },
+  "option.sparklines": {
+    "message": "ミニグラフ"
+  },
+  "output.htmlPlaceholder": {
+    "message": "HTMLコードがここに表示されます"
+  },
+  "output.markdownPlaceholder": {
+    "message": "マークダウンコードがここに表示されます"
+  },
+  "output.urlPlaceholder": {
+    "message": "URLがここに表示されます"
+  },
+  "preview.imageAlt": {
+    "message": "プレビュー"
+  },
+  "preview.placeholder": {
+    "message": "埋め込みがここに表示されます"
+  },
+  "projectType.all": {
+    "message": "すべてのタイプ"
+  },
+  "projectType.bukkitPlugin": {
+    "message": "Bukkitプラグイン"
+  },
+  "projectType.datapack": {
+    "message": "データパック"
+  },
+  "projectType.mod": {
+    "message": "Mod"
+  },
+  "projectType.modpack": {
+    "message": "Modパック"
+  },
+  "projectType.plugin": {
+    "message": "プラグイン"
+  },
+  "projectType.resourcepack": {
+    "message": "リソースパック"
+  },
+  "projectType.shader": {
+    "message": "シェーダー"
+  },
+  "projectType.texturePack": {
+    "message": "テクスチャパック"
+  },
+  "section.configuration": {
+    "message": "設定"
+  },
+  "section.customization": {
+    "message": "カスタマイズ"
+  },
+  "section.embedCode": {
+    "message": "埋め込みコード"
+  },
+  "section.html": {
+    "message": "HTML"
+  },
+  "section.markdown": {
+    "message": "マークダウン"
+  },
+  "section.preview": {
+    "message": "プレビュー"
+  },
+  "section.url": {
+    "message": "URL"
+  },
+  "target.author": {
+    "message": "作者"
+  },
+  "target.collection": {
+    "message": "コレクション"
+  },
+  "target.organization": {
+    "message": "組織"
+  },
+  "target.project": {
+    "message": "プロジェクト"
+  },
+  "target.resource": {
+    "message": "リソース"
+  },
+  "target.user": {
+    "message": "ユーザー"
+  },
+  "type.badge": {
+    "message": "バッジ"
+  },
+  "type.card": {
+    "message": "カード"
+  },
+  "value.label.author": {
+    "message": "作者 ID"
+  },
+  "value.label.collection": {
+    "message": "コレクションID"
+  },
+  "value.label.default": {
+    "message": "値"
+  },
+  "value.label.organization": {
+    "message": "組織識別子"
+  },
+  "value.label.project.default": {
+    "message": "プロジェクト識別子"
+  },
+  "value.label.project.numeric": {
+    "message": "プロジェクトID"
+  },
+  "value.label.resource": {
+    "message": "リソースID"
+  },
+  "value.label.user.curseforge": {
+    "message": "ユーザー ID"
+  },
+  "value.label.user.default": {
+    "message": "ユーザー名"
+  },
+  "value.placeholder.author": {
+    "message": "作者 IDを入力"
+  },
+  "value.placeholder.collection": {
+    "message": "コレクションIDを入力"
+  },
+  "value.placeholder.organization": {
+    "message": "組織の識別子またはIDを入力"
+  },
+  "value.placeholder.project.default": {
+    "message": "プロジェクトIDまたは識別子を入力"
+  },
+  "value.placeholder.project.numeric": {
+    "message": "プロジェクト ID を入力"
+  },
+  "value.placeholder.resource": {
+    "message": "リソースIDを入力"
+  },
+  "value.placeholder.user.curseforge": {
+    "message": "ユーザー IDを入力"
+  },
+  "value.placeholder.user.default": {
+    "message": "ユーザー名または ID を入力"
+  },
+  "warning.apiSlow": {
+    "message": "{platform} APIの応答が遅いです。埋め込みの読み込みに時間がかかる場合があります。"
+  }
+}
